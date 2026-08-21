@@ -2,7 +2,16 @@
 
 ## 📌 Project Overview
 
+The **Text Summarizer Project** is an end-to-end **Natural Language Processing (NLP)** application designed to automatically generate concise and meaningful summaries from long text documents.  
+This project demonstrates the complete **machine learning lifecycle**, including data ingestion, preprocessing, model training, evaluation, and deployment readiness.
 
+The system helps reduce reading time while preserving the most important information, making it useful for applications such as:
+- News article summarization
+- Research paper condensation
+- Document analysis
+- Educational content summarization
+
+This project is implemented using **Python** and modern **NLP libraries**, following clean coding practices and modular project architecture.
 
 ---
 
