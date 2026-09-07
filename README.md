@@ -27,13 +27,7 @@ This project is implemented using **Python** and modern **NLP libraries**, follo
 
 ## 🧠 Key Concepts Used
 
-- Natural Language Processing (NLP)
-- Text Cleaning & Preprocessing
-- Tokenization
-- Transformer-based Models (Hugging Face)
-- Model Training & Evaluation
-- Modular Code Architecture
-- Pipeline-based Design
+
 
 ---
 
